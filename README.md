@@ -68,6 +68,30 @@ Provides granular batting and bowling statistics, dismissal details, boundaries,
 
 ![Match scorecard](Cricket_Scorecard.png)
 
+## Data Model
+
+The Power BI solution uses a relational data model consisting
+of seven tables, combining match-level data, ball-by-ball
+records, player information, team details and season results.
+
+![Power BI Data Model](Data_Model.png)
+
+### Data Modelling Techniques
+
+- One-to-many relationships
+- Match-level and delivery-level data integration
+- Reference tables for player and team information
+- Relationship-based filter propagation
+- Centralised DAX measures table
+- Disconnected helper table for dynamic scorecard selection
+
+### Analytical Calculations
+
+The dedicated measures table contains DAX calculations
+supporting batting averages, strike rates, bowling economy,
+wicket analysis, cumulative runs, team performance,
+venue statistics and player comparisons.
+
 ## Project scope
 
 This independent portfolio project demonstrates how detailed sports data can be transformed into interactive analytical reporting. Findings refer to the displayed report data and filter selections rather than live IPL statistics.
