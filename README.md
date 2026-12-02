@@ -1,77 +1,73 @@
-#🏏 **IPL Cricket Analytics Dashboard – Power BI**#
+# IPL Cricket Analytics | Power BI
 
-**Project Overview**
+An end-to-end sports analytics portfolio project exploring Indian Premier League (IPL) match, team and player performance across the 2008–2025 period. The interactive Power BI report contains seven analytical views, from tournament-level summaries to individual match scorecards.
 
-This project presents an interactive Power BI dashboard developed to analyse Indian Premier League (IPL) cricket data across multiple seasons.
+**[View the interactive Power BI report](https://app.powerbi.com/view?r=eyJrIjoiYzc0ZTAyYjUtZTQwNC00ZmY5LWIzNWUtNTA5OTExNTA4NDU1IiwidCI6IjZmZTRkYzkxLWM3NWItNDRjMS1hYThhLWYxNTE2ZGZiOGNiNCJ9)**
 
-The dashboard transforms raw cricket datasets into meaningful insights, helping users explore team performance, match results, batting and bowling statistics, and overall tournament trends.
+## Technical skills demonstrated
 
-The project focuses on data preparation, data modelling, DAX calculations and interactive data visualisation.
+- **Power BI & DAX:** KPI measures, conditional calculations, aggregations and performance ratios.
+- **Data modelling:** Combining match-level, innings-level and ball-by-ball data to support analysis at different levels of detail.
+- **Exploratory analysis:** Historical trends, player rankings, scoring patterns, partnerships and opposition comparisons.
+- **Interactive reporting:** Season, team and player filters, page navigation and match-level drill-through.
+- **Geospatial analysis:** Azure Maps for venue exploration.
 
-**Tools & Technologies**
+## Dashboard overview
 
-Tool          |     Purpose
+### 1. Season overview
 
-Power BI      -    Dashboard development and data visualisation  
-Power Query   -    Data cleaning and transformation  
-DAX           -    Measures, calculated metrics and KPIs  
-Excel         -    Supporting data preparation and analysis  
+Tournament winners, runners-up, season KPIs and historical playoff performance.
 
-**Dashboard Features**
-The dashboard provides interactive analysis across several areas:
+**Finding:** Chennai Super Kings and Mumbai Indians each recorded five championship titles in the historical summary. Chennai defeated Mumbai in the 2010 final.
 
-Season Analysis: Explore IPL performance across different seasons.  
-Team Performance: Analyse team wins, matches played and tournament performance.  
-Batting Analysis: Examine batting performance, runs, boundaries and scoring trends.  
-Bowling Analysis: Explore bowling performance and wicket-taking statistics.  
-Match Analysis: Review match results, toss decisions and winning margins.  
-Venue Analysis: Compare match outcomes and performance across different venues.  
+![Season overview](Cricket_home.png)
 
+### 2. Team performance analysis
 
-**Data Preparation & Modelling**
-The project involved preparing and organising IPL datasets for analysis.
+Compares team scoring, wickets, leading players, dismissal types, toss outcomes and powerplay versus death-over performance.
 
-Key activities included:
-- Cleaning and transforming raw datasets using Power Query.
-- Preparing structured datasets for Power BI analysis.
-- Establishing relationships between relevant data tables.
-- Developing DAX measures to calculate performance metrics.
-- Creating interactive filters and visualisations to support data exploration.
+**Finding:** For Rajasthan Royals in 2012, Ajinkya Rahane led the displayed batting rankings with 560 runs, followed by Rahul Dravid with 462. Average powerplay scoring was 53 runs versus 49 in the death overs.
 
-**Key Analytical Objectives**
+![Team analysis](Cricket_Team.png)
 
-The dashboard aims to answer questions such as:
-- Which teams have achieved the most victories?
-- How does team performance change across seasons?
-- Which batters have scored the most runs?
-- Which bowlers have taken the most wickets?
-- How do toss decisions relate to match outcomes?
-- Which venues have hosted the most successful teams?
-- And many more player team and match data analysis
+### 3. Batting analysis
 
-**Dashboard Screenshots**  
-Screenshots of the Power BI dashboard will be included here to demonstrate the report design, interactive visuals and analytical capabilities.
+Explores batting averages, strike rates, scoring distributions, seasonal performance, partnerships and batter-versus-bowler matchups.
 
+**Finding:** Glenn Maxwell's displayed record includes 2,820 runs at a strike rate of 155.12. His highest seasonal run total in the chart was 552 in 2014, followed by 513 in 2021. Caught was his most frequent dismissal type.
 
-**Project Objectives**  
-The main objective of this project was to demonstrate practical data analytics skills, including data preparation, data modelling, analytical calculations and the development of interactive business intelligence dashboards.
-This project also demonstrates the ability to convert raw datasets into structured information and meaningful visual insights.
+![Batting analysis](Cricket_Batsman.png)
 
+### 4. Bowling analysis
 
+Evaluates wickets, economy rates, bowling averages, delivery outcomes, dismissal types and match-level bowling figures.
 
+**Finding:** Sunil Narine recorded seven wickets in eight matches in the selected 2015 view, with an economy of 7.53 and best figures of 4/19. His historical wicket chart peaks at 24 in 2012.
 
+![Bowling analysis](Cricket_Bowler.png)
 
+### 5. Fixtures and results
 
+Enables match selection, result exploration, player-of-the-match reporting and over-by-over cumulative scoring comparisons.
 
+**Finding:** On 9 April 2017, Mumbai Indians successfully chased Kolkata Knight Riders' 178/7, finishing on 180/6 and winning by four wickets.
 
+![Fixtures and results](Cricket_Fixtures.png)
 
+### 6. Venue analysis
 
+Uses Azure Maps to explore match locations alongside scoring, wicket and team-performance indicators.
 
+![Venue analysis](Cricket_Venue.png)
 
+### 7. Match scorecard
 
+Provides granular batting and bowling statistics, dismissal details, boundaries, wickets and economy rates through match-level drill-through.
 
+**Finding:** In the selected match on 24 April 2017, Rising Pune Supergiant defeated Mumbai Indians by three runs. Rohit Sharma scored 58 from 40 balls, while Jaydev Unadkat took three wickets.
 
+![Match scorecard](Cricket_Scorecard.png)
 
+## Project scope
 
-
-
+This independent portfolio project demonstrates how detailed sports data can be transformed into interactive analytical reporting. Findings refer to the displayed report data and filter selections rather than live IPL statistics.
